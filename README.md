@@ -30,6 +30,7 @@
 | [CarSpot](https://ahmedismail.vercel.app/work/carspot) | Automotive marketplace backend at MMB |
 | [Jiovaniaff](https://ahmedismail.vercel.app/work/jiovaniaff) | Affiliate SaaS v2 and e-commerce backends at Nullisues |
 | [Cardnet](https://cardnet.sa/ar) ([Google Play](https://play.google.com/store/apps/details?id=sa.hl.cardnet)) | E-commerce backend on contract via 7lsoft: digital cards, electronics, and e-invoicing |
+| [eFatorh](https://web.efatorh.com/) ([Google Play](https://play.google.com/store/apps/details?id=com.hlsoft.efatorh)) | Contract backend work on a retail accounting and e-invoicing app: custom API modules and SaaS subscription integrations |
 | [فوازير وحلها (Fawazir)](https://play.google.com/store/apps/details?id=com.mubdaa.fwazir) | Arabic riddles game on Android, published by Mubdaa (100K+ downloads) |
 
 Most of this is client and company work, so the code isn't public.
