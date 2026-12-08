@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Ahmed Ismail 👋
 
-<!--
-**Isayama3/Isayama3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer with a backend focus.** 5+ years building APIs, data pipelines, integrations, and the infrastructure that keeps products fast and reliable, across travel, SaaS, marketplace, and mobile products.
 
-Here are some ideas to get you started:
+[Portfolio](https://ahmedismail.vercel.app/) · [CV](https://ahmedismail.vercel.app/cv.pdf) · [LinkedIn](https://linkedin.com/in/isayama3) · [Email](mailto:ahmed.ismail11199@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+- **Languages and frameworks:** PHP, Laravel, Node.js, Express, TypeScript
+- **Data and search:** PostgreSQL, MySQL, MongoDB, Redis, Meilisearch, Elasticsearch
+- **Realtime and infrastructure:** WebSockets, Horizon / queues, Docker, Git
+- **Integrations:** Stripe, PayTabs, PayFort, Paymob, third-party hotel rate and content providers
+
+## Highlights from Hojuzat (OTA travel platform)
+
+- Cut hotel list and rate-fetch load time from ~2 minutes to ~10 seconds through caching, query, and API payload work
+- Took multi-supplier ingest, room mapping, and Meilisearch indexing from hours to seconds with async workers and streaming generators
+- Built a Strategy/Factory + DI integration layer for third-party hotel rates and content without rewriting core search and booking
+- Shipped API V1 → V2 with parallel services and OpenAPI
+
+## Selected work
+
+| Project | What I worked on |
+| --- | --- |
+| [Hojuzat](https://ahmedismail.vercel.app/work/hojuzat) | Search, booking, and supplier pricing backends for web and mobile |
+| [EOT](https://ahmedismail.vercel.app/work/eot) | Backend team work at Neotrick for an Arabic group game platform |
+| [King Khalid Foundation Careers](https://ahmedismail.vercel.app/work/kkf-careers) | Backend team work at Neotrick for the careers portal |
+| [CarSpot](https://ahmedismail.vercel.app/work/carspot) | Automotive marketplace backend at MMB |
+| [Jiovaniaff](https://ahmedismail.vercel.app/work/jiovaniaff) | Affiliate SaaS v2 and e-commerce backends at Nullisues |
+
+Most of this is client and company work, so the code isn't public.
+
+## Get in touch
+
+Open to backend-focused software engineering roles and contract work: **ahmed.ismail11199@gmail.com**
