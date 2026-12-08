@@ -17,6 +17,8 @@
 - Took multi-supplier ingest, room mapping, and Meilisearch indexing from hours to seconds with async workers and streaming generators
 - Built a Strategy/Factory + DI integration layer for third-party hotel rates and content without rewriting core search and booking
 - Shipped API V1 → V2 with parallel services and OpenAPI
+- Participated in designing the application schema and system architecture
+- Built the service that fetches hotels from all over the world
 
 ## Selected work
 
@@ -27,6 +29,7 @@
 | [King Khalid Foundation Careers](https://ahmedismail.vercel.app/work/kkf-careers) | Backend team work at Neotrick for the careers portal |
 | [CarSpot](https://ahmedismail.vercel.app/work/carspot) | Automotive marketplace backend at MMB |
 | [Jiovaniaff](https://ahmedismail.vercel.app/work/jiovaniaff) | Affiliate SaaS v2 and e-commerce backends at Nullisues |
+| [فوازير وحلها (Fawazir)](https://play.google.com/store/apps/details?id=com.mubdaa.fwazir) | Arabic riddles game on Android, published by Mubdaa (100K+ downloads) |
 
 Most of this is client and company work, so the code isn't public.
 
