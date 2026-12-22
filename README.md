@@ -1,8 +1,19 @@
 # Hi, I'm Ahmed Ismail 👋
 
-**Senior Backend Engineer** with +5 years of experience building APIs, search and third-party integrations for booking, ride-sharing, e-commerce and multi-tenant SaaS products. Works with Laravel, Node.js, TypeScript and PostgreSQL, with a focus on performance, queues and real-time features.
+**Senior Backend Engineer** with 5 years of experience building APIs, search and third-party integrations for booking, ride-sharing, e-commerce and multi-tenant SaaS products. Works with Laravel, Node.js, TypeScript and PostgreSQL, with a focus on performance, queues and real-time features.
 
-[Portfolio](https://ahmedismail.vercel.app/) · [LinkedIn](https://linkedin.com/in/isayama3) · [Email](mailto:ahmed.ismail11199@gmail.com)
+[Portfolio](https://ahmedismail.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/isayama3) · [Email](mailto:ahmed.ismail11199@gmail.com)
+
+## Currently building: Wanas
+
+Arabic women's health platform that I planned, built and deployed on my own, working as its product engineer.
+
+- Laravel API, two Flutter apps (mothers and doctors) and two Filament dashboards (admin and clinics)
+- Built with AI coding agents through my own [agentic workflow](https://github.com/Isayama3/Agentic-Workflow). I review the code and test each feature myself
+- Voice-to-draft prescriptions with Gemini, reviewed by the doctor before saving
+- GitHub Actions CI/CD with Pint, Larastan (level 8) and Pest
+
+[Project details](https://ahmedismail.vercel.app/work/wanas) · [wanas.me](https://wanas.me)
 
 ## Tech stack
 
@@ -12,6 +23,7 @@
 - **Queues and real-time:** RabbitMQ, Laravel Horizon, Redis Pub/Sub, WebSockets, Laravel Reverb
 - **DevOps:** Docker, Kubernetes, Helm, GitHub Actions, GitLab CI, GCP, Grafana
 - **Integrations:** Stripe, PayTabs, PayFort, Paymob, Tabby, Tamara, Zoho Books, hotel APIs
+- **AI development:** Claude Code, Cursor, agentic workflows, MCP
 
 ## Highlights from Hojuzat (hotel booking platform)
 
@@ -27,7 +39,6 @@
 | [H3 Hexagon Generator](https://github.com/Isayama3/h3-hexagon-generator) | Python CLI that covers countries and cities with H3 hexagons |
 | [Social App](https://github.com/Isayama3/social-app) | Node.js, TypeScript and Express REST API with MongoDB and JWT auth |
 | [Agentic Workflow](https://github.com/Isayama3/Agentic-Workflow) | Rules and review agents for AI coding tools, used to build Wanas |
-| [Wanas](https://wanas.me) | Arabic women's health and motherhood app. I deployed it and built its GitHub Actions CI/CD |
 
 ## Selected client work
 
@@ -45,4 +56,4 @@ Client and company code isn't public.
 
 ## Get in touch
 
-Open to remote and hybrid backend roles: **ahmed.ismail11199@gmail.com**
+Open to remote and hybrid backend roles, and to relocation: **ahmed.ismail11199@gmail.com**
