@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Ismail 👋
 
-**Senior Backend Engineer** with 5 years of experience in Laravel, Node.js and PostgreSQL, across hotel booking, ride-sharing, e-commerce and multi-tenant SaaS.
+**Senior Backend Engineer** with 5 years of experience building APIs, search and third-party integrations for booking, ride-sharing, e-commerce and multi-tenant SaaS products. Works with Laravel, Node.js, TypeScript and PostgreSQL, with a focus on performance, queues and real-time features.
 
 [Portfolio](https://ahmedismail.vercel.app/) · [LinkedIn](https://linkedin.com/in/isayama3) · [Email](mailto:ahmed.ismail11199@gmail.com)
 
