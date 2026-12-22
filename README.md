@@ -1,40 +1,48 @@
 # Hi, I'm Ahmed Ismail 👋
 
-**Software Engineer with a backend focus.** 5+ years building APIs, data pipelines, integrations, and the infrastructure that keeps products fast and reliable, across travel, SaaS, marketplace, and mobile products.
+**Senior Backend Engineer** with 5 years of experience in Laravel, Node.js and PostgreSQL, across hotel booking, ride-sharing, e-commerce and multi-tenant SaaS.
 
-[Portfolio](https://ahmedismail.vercel.app/) · [CV](https://ahmedismail.vercel.app/cv.pdf) · [LinkedIn](https://linkedin.com/in/isayama3) · [Email](mailto:ahmed.ismail11199@gmail.com)
+[Portfolio](https://ahmedismail.vercel.app/) · [LinkedIn](https://linkedin.com/in/isayama3) · [Email](mailto:ahmed.ismail11199@gmail.com)
 
 ## Tech stack
 
-- **Languages and frameworks:** PHP, Laravel, Node.js, Express, TypeScript
+- **Languages:** PHP, TypeScript, JavaScript, Python, Go, C#, SQL
+- **Frameworks:** Laravel, Node.js, Express.js, Strapi, Filament
 - **Data and search:** PostgreSQL, MySQL, MongoDB, Redis, Meilisearch, Elasticsearch
-- **Realtime and infrastructure:** WebSockets, Horizon / queues, Docker, Git
-- **Integrations:** Stripe, PayTabs, PayFort, Paymob, third-party hotel rate and content providers
+- **Queues and real-time:** RabbitMQ, Laravel Horizon, Redis Pub/Sub, WebSockets, Laravel Reverb
+- **DevOps:** Docker, Kubernetes, Helm, GitHub Actions, GitLab CI, GCP, Grafana
+- **Integrations:** Stripe, PayTabs, PayFort, Paymob, Tabby, Tamara, Zoho Books, hotel APIs
 
-## Highlights from Hojuzat (OTA travel platform)
+## Highlights from Hojuzat (hotel booking platform)
 
-- Cut hotel list and rate-fetch load time from ~2 minutes to ~10 seconds through caching, query, and API payload work
-- Took multi-supplier ingest, room mapping, and Meilisearch indexing from hours to seconds with async workers and streaming generators
-- Built a Strategy/Factory + DI integration layer for third-party hotel rates and content without rewriting core search and booking
-- Shipped API V1 → V2 with parallel services and OpenAPI
-- Participated in designing the application schema and system architecture
-- Built the service that fetches hotels from all over the world
+- Cut hotel search time by over 90%, sending results live in chunks over WebSockets
+- Built a 3-layer hotel import that cut runs from hours to minutes
+- Built hotel search with Meilisearch: fuzzy text search, ranking and filters
+- Took turns as Scrum Master and led the backend team and deployments for 2 sprints
 
-## Selected work
+## Open source and side projects
+
+| Project | What it is |
+| --- | --- |
+| [H3 Hexagon Generator](https://github.com/Isayama3/h3-hexagon-generator) | Python CLI that covers countries and cities with H3 hexagons |
+| [Social App](https://github.com/Isayama3/social-app) | Node.js, TypeScript and Express REST API with MongoDB and JWT auth |
+| [Agentic Workflow](https://github.com/Isayama3/Agentic-Workflow) | Rules and review agents for AI coding tools, used to build Wanas |
+| [Wanas](https://wanas.me) | Arabic women's health and motherhood app. I deployed it and built its GitHub Actions CI/CD |
+
+## Selected client work
 
 | Project | What I worked on |
 | --- | --- |
-| [Hojuzat](https://ahmedismail.vercel.app/work/hojuzat) | Search, booking, and supplier pricing backends for web and mobile |
-| [EOT](https://ahmedismail.vercel.app/work/eot) | Backend team work at Neotrick for an Arabic group game platform |
-| [King Khalid Foundation Careers](https://ahmedismail.vercel.app/work/kkf-careers) | Backend team work at Neotrick for the careers portal |
-| [CarSpot](https://ahmedismail.vercel.app/work/carspot) | Automotive marketplace backend at MMB |
-| [Jiovaniaff](https://ahmedismail.vercel.app/work/jiovaniaff) | Affiliate SaaS v2 and e-commerce backends at Nullisues |
-| [Cardnet](https://cardnet.sa/ar) ([Google Play](https://play.google.com/store/apps/details?id=sa.hl.cardnet)) | E-commerce backend on contract via 7lsoft: digital cards, electronics, and e-invoicing |
-| [eFatorh](https://web.efatorh.com/) ([Google Play](https://play.google.com/store/apps/details?id=com.hlsoft.efatorh)) | Contract backend work on a retail accounting and e-invoicing app: custom API modules and SaaS subscription integrations |
-| [فوازير وحلها (Fawazir)](https://play.google.com/store/apps/details?id=com.mubdaa.fwazir) | Arabic riddles game on Android, published by Mubdaa (100K+ downloads) |
+| [Hojuzat](https://ahmedismail.vercel.app/work/hojuzat) | Hotel search, imports and hotel API integrations |
+| [EOT](https://ahmedismail.vercel.app/work/eot) | Team work at Neotrick on APIs for a group game |
+| [King Khalid Foundation Careers](https://ahmedismail.vercel.app/work/kkf-careers) | Team work at Neotrick on the careers portal |
+| [CarSpot](https://ahmedismail.vercel.app/work/carspot) | Car marketplace backend at MMB Technology |
+| [Jiovaniaff](https://ahmedismail.vercel.app/work/jiovaniaff) | Affiliate SaaS and e-commerce backends at Nullissues |
+| [Cardnet](https://cardnet.sa/ar) and [eFatorh](https://web.efatorh.com/) | Bug fixing and maintenance, on contract via 7lsoft |
+| [Fawazir](https://play.google.com/store/apps/details?id=com.mubdaa.fwazir) | Arabic riddles game on Google Play, published by Mubdaa (100K+ downloads) |
 
-Most of this is client and company work, so the code isn't public.
+Client and company code isn't public.
 
 ## Get in touch
 
-Open to backend-focused software engineering roles and contract work: **ahmed.ismail11199@gmail.com**
+Open to remote and hybrid backend roles: **ahmed.ismail11199@gmail.com**
